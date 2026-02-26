@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        id="cordova-plugin-check-notifications-permission"
+        version="1.0.0">
+
+    <name>CheckNotificationsPermission</name>
+    <description>Cordova plugin to check if push notification permission is enabled</description>
+    <license>MIT</license>
+    <keywords>cordova,notifications,permission,push</keywords>
+
+    <js-module src="www/CheckNotificationsPermission.js" name="CheckNotificationsPermission">
+        <clobbers target="CheckNotificationsPermission" />
+    </js-module>
+
+    <!-- Android -->
+    <platform name="android">
+        <config-file target="res/xml/config.xml" parent="/*">
+            <feature name="CheckNotificationsPermission">
+                <param name="android-package" value="com.nichesoft.checknotificationspermission.CheckNotificationsPermission" />
+            </feature>
+        </config-file>
+
+        <source-file src="src/android/CheckNotificationsPermission.java"
+                     target-dir="src/com/nichesoft/checknotificationspermission" />
+
+        <framework src="androidx.core:core:1.6.0" />
+    </platform>
+
+    <!-- iOS -->
+    <platform name="ios">
+        <config-file target="config.xml" parent="/*">
+            <feature name="CheckNotificationsPermission">
+                <param name="ios-package" value="CheckNotificationsPermission" />
+            </feature>
+        </config-file>
+
+        <hook type="before_plugin_install" src="hooks/install_prerequisites.js" />
+        <hook type="after_plugin_add" src="hooks/add_swift_support.js" />
+
+        <source-file src="src/ios/CheckNotificationsPermission.swift" />
+
+        <framework src="UserNotifications.framework" />
+    </platform>
+
+</plugin>

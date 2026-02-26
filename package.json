@@ -1,0 +1,25 @@
+{
+  "name": "cordova-plugin-check-notifications-permission",
+  "version": "1.0.0",
+  "description": "Cordova plugin to check if push notification permission is enabled on Android and iOS",
+  "cordova": {
+    "id": "cordova-plugin-check-notifications-permission",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "notifications",
+    "permission",
+    "push",
+    "android",
+    "ios",
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios"
+  ],
+  "author": "Paulo Cesar",
+  "license": "MIT"
+}
