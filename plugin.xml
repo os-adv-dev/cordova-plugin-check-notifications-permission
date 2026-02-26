@@ -10,7 +10,7 @@
     <keywords>cordova,notifications,permission,push</keywords>
 
     <js-module src="www/CheckNotificationsPermission.js" name="CheckNotificationsPermission">
-        <clobbers target="CheckNotificationsPermission" />
+        <clobbers target="cordova.plugins.CheckNotificationsPermission" />
     </js-module>
 
     <!-- Android -->
